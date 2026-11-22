@@ -1,19 +1,17 @@
 # SPECTRE implementations
 
-Protocol-Version: 2.0.0
-Protocol: [.agents/spectre/SPECTRE-PROTOCOL.md](.agents/spectre/SPECTRE-PROTOCOL.md)
-Status-Schema-Version: v2
-Storage-Mode: flat
+Protocol-Version: 1.0.0
+Protocol-SHA256: 5a90409736ecc8357b3a4e93530fffd94c8c008bcc3ed48a16351b450eb046a7
+Protocol: [.agents/spectre/runtime/SPECTRE-PROTOCOL.md](.agents/spectre/runtime/SPECTRE-PROTOCOL.md)
 
-This is the sole active lifecycle ledger. Archived decision rows and record paths are preserved
-under `.agents/spectre/archive/` once an archive exists.
+This is the live ledger: targets, providers and implementations. Archived rows live in the __archive folders' ARCHIVE.md files.
 
-## xray-mini-app-template-react implementation status
+## Targets
 
-Target: xray-mini-app-template-react
+| Target | Label | Path | Status | Reason |
+| --- | --- | --- | --- | --- |
+| `xray-mini-app-template-react` | XRAY Mini App Template React | `./` | `ACTIVE` | Repository bootstrap |
 
-### Implementation ledger
+## Providers
 
-| ID | Title | Instruction | State | Result | Evidence mode | Decision proof |
-| --- | --- | --- | --- | --- | --- | --- |
-No implementation records.
+## Implementations
