@@ -49,10 +49,10 @@ CIP-30 events, exercises direct requests, and installs `window.cardano.xrayBridg
 CIP-30 access.
 
 See the XRAY JavaScript SDK documentation for the complete
-[Mini App Bridge](https://github.com/xray-network/xray/tree/main/js/packages/mini-app-bridge),
-[Platform v1](https://github.com/xray-network/xray/blob/main/js/packages/mini-app-bridge/README-PLATFORM.md),
-[Cardano v1](https://github.com/xray-network/xray/blob/main/js/packages/mini-app-bridge/README-CARDANO.md), and
-[Cardano CIP-30 v1](https://github.com/xray-network/xray/blob/main/js/packages/mini-app-bridge/README-CARDANO-CIP30.md)
+[Mini App Bridge](https://github.com/xray-network/xray-libs/tree/main/js/xray-js-mini-app-bridge),
+[Platform v1](https://github.com/xray-network/xray-libs/blob/main/js/xray-js-mini-app-bridge/README-PLATFORM.md),
+[Cardano v1](https://github.com/xray-network/xray-libs/blob/main/js/xray-js-mini-app-bridge/README-CARDANO.md), and
+[Cardano CIP-30 v1](https://github.com/xray-network/xray-libs/blob/main/js/xray-js-mini-app-bridge/README-CARDANO-CIP30.md)
 contracts.
 
 ## Architecture
